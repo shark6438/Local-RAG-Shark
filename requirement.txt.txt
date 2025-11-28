@@ -1,0 +1,16 @@
+# 核心框架
+langchain
+langchain-community
+chromadb
+
+# 前端界面
+streamlit
+
+# 模型与推理
+ollama
+sentence-transformers
+transformers
+torch
+
+# 工具库
+huggingface-hub
